@@ -5,464 +5,422 @@
     <link>https://github.com/tinykings/RedditJson</link>
     <description>Up to 10 ranked posts per community, from Reddit’s Top Today pages.</description>
     <atom:link href="https://raw.githubusercontent.com/tinykings/RedditJson/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 16:11:02 GMT</lastBuildDate>
-    <reddit:checkedAt>2026-12-13T16:11:02.525Z</reddit:checkedAt>
-    <reddit:source name="sysadmin" status="ok" count="10" last_success_at="2026-12-13T16:11:02.525Z" />
-    <reddit:source name="apple" status="ok" count="10" last_success_at="2026-12-13T16:11:02.525Z" />
-    <reddit:source name="technology" status="ok" count="10" last_success_at="2026-12-13T16:11:02.525Z" />
-    <reddit:source name="ChatGPT" status="ok" count="10" last_success_at="2026-12-13T16:11:02.525Z" />
-    <reddit:source name="GrokBot" status="ok" count="10" last_success_at="2026-12-13T16:11:02.525Z" />
+    <lastBuildDate>Mon, 14 Dec 2026 16:56:48 GMT</lastBuildDate>
+    <reddit:checkedAt>2026-12-14T16:56:48.953Z</reddit:checkedAt>
+    <reddit:source name="sysadmin" status="ok" count="10" last_success_at="2026-12-14T16:56:48.953Z" />
+    <reddit:source name="apple" status="ok" count="6" last_success_at="2026-12-14T16:56:48.953Z" />
+    <reddit:source name="technology" status="ok" count="10" last_success_at="2026-12-14T16:56:48.953Z" />
+    <reddit:source name="ChatGPT" status="ok" count="10" last_success_at="2026-12-14T16:56:48.953Z" />
+    <reddit:source name="GrokBot" status="ok" count="9" last_success_at="2026-12-14T16:56:48.953Z" />
     <item>
-      <title>Who acctully got hit by NemesIIS ? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yj8jmw/who_acctully_got_hit_by_nemesiis/</link>
-      <guid isPermaLink="false">t3_1yj8jmw</guid>
+      <title>Known Issue: Users may periodically be asked to sign-in whenever Microsoft Office apps are restarted (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykinz0/known_issue_users_may_periodically_be_asked_to/</link>
+      <guid isPermaLink="false">t3_1ykinz0</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>If you could go back to the past would you still go into the IT field (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjapja/if_you_could_go_back_to_the_past_would_you_still/</link>
-      <guid isPermaLink="false">t3_1yjapja</guid>
+      <title>Azure storage account outage 12-13-26 (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yk3xdq/azure_storage_account_outage_121326/</link>
+      <guid isPermaLink="false">t3_1yk3xdq</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Things AI probably can’t do… unboxing, unwrapping and separating 450 ethernet cables and beautifying and recabling our MDF. Job security? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjekhq/things_ai_probably_cant_do_unboxing_unwrapping/</link>
-      <guid isPermaLink="false">t3_1yjekhq</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>sysadmin</category>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>What is wrong with Windows Updates (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjuugw/what_is_wrong_with_windows_updates/</link>
-      <guid isPermaLink="false">t3_1yjuugw</guid>
+      <title>Can someone explain to me what AI Datacenter noise is like compared to typical datacenters? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykbj2n/can_someone_explain_to_me_what_ai_datacenter/</link>
+      <guid isPermaLink="false">t3_1ykbj2n</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Emergency VGW patch alert from Microsoft, anyone heard more? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjdxln/emergency_vgw_patch_alert_from_microsoft_anyone/</link>
-      <guid isPermaLink="false">t3_1yjdxln</guid>
+      <title>Azure DNS b0rked. Causing issues all over the internet. (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykq56t/azure_dns_b0rked_causing_issues_all_over_the/</link>
+      <guid isPermaLink="false">t3_1ykq56t</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Another long lasting Microsoft outage... (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjigdc/another_long_lasting_microsoft_outage/</link>
-      <guid isPermaLink="false">t3_1yjigdc</guid>
+      <title>Insights into the Australian Woolworths hack? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykjl7g/insights_into_the_australian_woolworths_hack/</link>
+      <guid isPermaLink="false">t3_1ykjl7g</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>sysadmin</category>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Office Sign-in &amp; Activation Issues since December 14, 2026 (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yki2si/office_signin_activation_issues_since_december_14/</link>
+      <guid isPermaLink="false">t3_1yki2si</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>How do you deal with constant updating due to CVE&apos;s? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjccut/how_do_you_deal_with_constant_updating_due_to_cves/</link>
-      <guid isPermaLink="false">t3_1yjccut</guid>
+      <title>Users getting prompted to sign to m365 (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykp23w/users_getting_prompted_to_sign_to_m365/</link>
+      <guid isPermaLink="false">t3_1ykp23w</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Question about NemesIIS and .Net Framework (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjulhv/question_about_nemesiis_and_net_framework/</link>
-      <guid isPermaLink="false">t3_1yjulhv</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>sysadmin</category>
-      <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Did you have Defender custom detections for NemesIIS and similar? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjjwax/did_you_have_defender_custom_detections_for/</link>
-      <guid isPermaLink="false">t3_1yjjwax</guid>
+      <title>VMware Tools disappeared from Windows servers after december CU (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yk55yr/vmware_tools_disappeared_from_windows_servers/</link>
+      <guid isPermaLink="false">t3_1yk55yr</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>pfSense vs OPENSense (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yjt7zz/pfsense_vs_opensense/</link>
-      <guid isPermaLink="false">t3_1yjt7zz</guid>
+      <title>M365 Apps constantly asking to sign in (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ykac1w/m365_apps_constantly_asking_to_sign_in/</link>
+      <guid isPermaLink="false">t3_1ykac1w</guid>
       <description>Open the Reddit discussion.</description>
       <category>sysadmin</category>
       <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Apple closed a unionized store. Former workers are opening their own Hampden repair shop. (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yja7rf/apple_closed_a_unionized_store_former_workers_are/</link>
-      <guid isPermaLink="false">t3_1yja7rf</guid>
+      <title>Built a GUI around OSDCloud to reimage the laptops we bought out at end of lease. (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yk3xex/built_a_gui_around_osdcloud_to_reimage_the/</link>
+      <guid isPermaLink="false">t3_1yk3xex</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>sysadmin</category>
+      <reddit:rank>12</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Apple Pay Now Lets You &apos;Pay Later&apos; With PayPal (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1yklysx/apple_pay_now_lets_you_pay_later_with_paypal/</link>
+      <guid isPermaLink="false">t3_1yklysx</guid>
       <description>Open the Reddit discussion.</description>
       <category>apple</category>
       <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>YouTube has new app icons. How to change yours. (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjd6ta/youtube_has_new_app_icons_how_to_change_yours/</link>
-      <guid isPermaLink="false">t3_1yjd6ta</guid>
+      <title>Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ykny85/hackintosh_running_macos_27_natively_on_a_lenovo/</link>
+      <guid isPermaLink="false">t3_1ykny85</guid>
       <description>Open the Reddit discussion.</description>
       <category>apple</category>
       <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>If anyone at Apple is seeing this please release the mini pencil for the duo; even if it’s late 🥲😭💔 (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjn6vb/if_anyone_at_apple_is_seeing_this_please_release/</link>
-      <guid isPermaLink="false">t3_1yjn6vb</guid>
+      <title>Does Mail categorization ever get less dumb? (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ykmg7v/does_mail_categorization_ever_get_less_dumb/</link>
+      <guid isPermaLink="false">t3_1ykmg7v</guid>
       <description>Open the Reddit discussion.</description>
       <category>apple</category>
       <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Audiobookify - EPUB Reader &amp; Offline Neural TTS w/ Multi Character Narration (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjtx5t/audiobookify_epub_reader_offline_neural_tts_w/</link>
-      <guid isPermaLink="false">t3_1yjtx5t</guid>
+      <title>Inside Apple’s Most Interesting MacBook Pro (14-inch, M5 Max, 2026) with ProLED XDR Display (Teardown) - iFixit (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1yk25wv/inside_apples_most_interesting_macbook_pro_14inch/</link>
+      <guid isPermaLink="false">t3_1yk25wv</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>apple</category>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Prompt your own timer/stopwatch/alarm/clock, with widgets: an app called Chronk (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ykdbub/prompt_your_own_timerstopwatchalarmclock_with/</link>
+      <guid isPermaLink="false">t3_1ykdbub</guid>
       <description>Open the Reddit discussion.</description>
       <category>apple</category>
       <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Color Picker for Safari (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjtcbd/color_picker_for_safari/</link>
-      <guid isPermaLink="false">t3_1yjtcbd</guid>
+      <title>John Ternus Says He Uses Siri AI Multiple Times a Day, Calls Siri AI Uniquely Capable (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1yklrkk/john_ternus_says_he_uses_siri_ai_multiple_times_a/</link>
+      <guid isPermaLink="false">t3_1yklrkk</guid>
       <description>Open the Reddit discussion.</description>
       <category>apple</category>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Xbox suspended players for unlocking a GTA VI achievement containing profanity (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ykndpm/xbox_suspended_players_for_unlocking_a_gta_vi/</link>
+      <guid isPermaLink="false">t3_1ykndpm</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>technology</category>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Ninja calls Epic Games’ use of AI in Fortnite “disgusting” following mass layoffs (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1yk7h68/ninja_calls_epic_games_use_of_ai_in_fortnite/</link>
+      <guid isPermaLink="false">t3_1yk7h68</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>technology</category>
+      <reddit:rank>3</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Stop the STOP CSAM Act (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1yk07vk/stop_the_stop_csam_act/</link>
+      <guid isPermaLink="false">t3_1yk07vk</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>technology</category>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Anthropic boss says &apos;we don&apos;t know how&apos; AI models work (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ykjq0a/anthropic_boss_says_we_dont_know_how_ai_models/</link>
+      <guid isPermaLink="false">t3_1ykjq0a</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>technology</category>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>NATO Cyber Chief Urges Governments and Citizens to Go Offline (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ykh84p/nato_cyber_chief_urges_governments_and_citizens/</link>
+      <guid isPermaLink="false">t3_1ykh84p</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>technology</category>
       <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>I built a send-to-kindle app (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjvyxn/i_built_a_sendtokindle_app/</link>
-      <guid isPermaLink="false">t3_1yjvyxn</guid>
+      <title>Flock cameras are still recording months after Illinois city banned police from using them (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1yklmx5/flock_cameras_are_still_recording_months_after/</link>
+      <guid isPermaLink="false">t3_1yklmx5</guid>
       <description>Open the Reddit discussion.</description>
-      <category>apple</category>
+      <category>technology</category>
       <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>selembar - pin your note to your lock screen (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjvxtc/selembar_pin_your_note_to_your_lock_screen/</link>
-      <guid isPermaLink="false">t3_1yjvxtc</guid>
+      <title>AI tripled our hardware bills in a year, wails Wikimedia Foundation (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ykknsw/ai_tripled_our_hardware_bills_in_a_year_wails/</link>
+      <guid isPermaLink="false">t3_1ykknsw</guid>
       <description>Open the Reddit discussion.</description>
-      <category>apple</category>
+      <category>technology</category>
       <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>I built an app to recreate your favorite moments with sound: falling asleep next to the ocean with a campfire next to your or your cat… (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjw8t7/i_built_an_app_to_recreate_your_favorite_moments/</link>
-      <guid isPermaLink="false">t3_1yjw8t7</guid>
+      <title>House House pulls 2019&apos;s Untitled Goose Game from Xbox store, donates revenue to BDS movement (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1yk12xw/house_house_pulls_2019s_untitled_goose_game_from/</link>
+      <guid isPermaLink="false">t3_1yk12xw</guid>
       <description>Open the Reddit discussion.</description>
-      <category>apple</category>
+      <category>technology</category>
       <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>I made a fully private, native, no subscription gym workout log (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjvguz/i_made_a_fully_private_native_no_subscription_gym/</link>
-      <guid isPermaLink="false">t3_1yjvguz</guid>
+      <title>Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ykq7iv/jensen_huangs_classified_testimony_enrages/</link>
+      <guid isPermaLink="false">t3_1ykq7iv</guid>
       <description>Open the Reddit discussion.</description>
-      <category>apple</category>
+      <category>technology</category>
       <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>I updated my app 10 times this year, looking for more feedback (Nonoverse - image logic puzzles for iPhone &amp; iPad) (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yjtfrn/i_updated_my_app_10_times_this_year_looking_for/</link>
-      <guid isPermaLink="false">t3_1yjtfrn</guid>
+      <title>Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised &apos;B30Z&apos; cluster packs 3x the… (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1yk606y/deleted_github_bug_report_posts_suggest_baidu/</link>
+      <guid isPermaLink="false">t3_1yk606y</guid>
       <description>Open the Reddit discussion.</description>
-      <category>apple</category>
+      <category>technology</category>
       <reddit:rank>12</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yja6ir/anthropic_employees_using_newfound_wealth_to/</link>
-      <guid isPermaLink="false">t3_1yja6ir</guid>
+      <title>GPT-6.3 Astra ran Blender on my MacBook and made a Game of Thrones intro for Hyderabad (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ykeeo2/gpt63_astra_ran_blender_on_my_macbook_and_made_a/</link>
+      <guid isPermaLink="false">t3_1ykeeo2</guid>
       <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <category>ChatGPT</category>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Kasier nurses set to strike over AI: ‘Patients should not be treated like guinea pigs’ (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjd01n/kasier_nurses_set_to_strike_over_ai_patients/</link>
-      <guid isPermaLink="false">t3_1yjd01n</guid>
+      <title>Astra-6.3 MAX is genuinely terrifying. Introducing CIRCULUS, a new transportation technology. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yk6um6/astra63_max_is_genuinely_terrifying_introducing/</link>
+      <guid isPermaLink="false">t3_1yk6um6</guid>
       <description>Open the Reddit discussion.</description>
-      <category>technology</category>
+      <category>ChatGPT</category>
       <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>OpenAI reportedly sees major revenue slowdown (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjhp9e/openai_reportedly_sees_major_revenue_slowdown/</link>
-      <guid isPermaLink="false">t3_1yjhp9e</guid>
+      <title>Astra 6.3 tells a joke about itself (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ykojlk/astra_63_tells_a_joke_about_itself/</link>
+      <guid isPermaLink="false">t3_1ykojlk</guid>
       <description>Open the Reddit discussion.</description>
-      <category>technology</category>
+      <category>ChatGPT</category>
       <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/5q2skzxgej7i1.png" />
     </item>
     <item>
-      <title>Divinity makes Baldur&apos;s Gate 3 &quot;look like it was a linear game,&quot; Larian boss Swen Vincke says: &quot;We&apos;ve never done something like this before&quot; (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjbhfo/divinity_makes_baldurs_gate_3_look_like_it_was_a/</link>
-      <guid isPermaLink="false">t3_1yjbhfo</guid>
+      <title>that’s right, it goes in the LLM hole (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ykezcx/thats_right_it_goes_in_the_llm_hole/</link>
+      <guid isPermaLink="false">t3_1ykezcx</guid>
       <description>Open the Reddit discussion.</description>
-      <category>technology</category>
+      <category>ChatGPT</category>
       <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Seagate has sold out all of 2027&apos;s HDD supply, keeps raising prices to test demand and still hasn&apos;t hit a price ceiling — margins surge… (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjlgas/seagate_has_sold_out_all_of_2027s_hdd_supply/</link>
-      <guid isPermaLink="false">t3_1yjlgas</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Microsoft Solitaire now costs $20 a year to play without ads (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjwvw0/microsoft_solitaire_now_costs_20_a_year_to_play/</link>
-      <guid isPermaLink="false">t3_1yjwvw0</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>&apos;Just terrifying&apos;: Customers fume over cyber incident that locked them out of Principal retirement accounts (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yj9qu9/just_terrifying_customers_fume_over_cyber/</link>
-      <guid isPermaLink="false">t3_1yj9qu9</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>12</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Finland is fast-tracking a constitutional change to let its spies and police watch homes and intercept private messages without a concrete… (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjqocs/finland_is_fasttracking_a_constitutional_change/</link>
-      <guid isPermaLink="false">t3_1yjqocs</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>13</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>December 1, 2027 Is A Sad Day For PlayStation Fans (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjvpry/december_1_2027_is_a_sad_day_for_playstation_fans/</link>
-      <guid isPermaLink="false">t3_1yjvpry</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>14</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>For the love of the game, don&apos;t break the internet (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yjjafj/for_the_love_of_the_game_dont_break_the_internet/</link>
-      <guid isPermaLink="false">t3_1yjjafj</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>technology</category>
-      <reddit:rank>16</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>ChatGPT found a crypto miner on my PC (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjam2o/chatgpt_found_a_crypto_miner_on_my_pc/</link>
-      <guid isPermaLink="false">t3_1yjam2o</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>ChatGPT</category>
-      <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>My dad doesn&apos;t know how to code at all and just built a custom iPhone USB tethering driver with ChatGPT because Apple&apos;s is from 2013 (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjik5h/my_dad_doesnt_know_how_to_code_at_all_and_just/</link>
-      <guid isPermaLink="false">t3_1yjik5h</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>ChatGPT</category>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Astra 6.3 made a John Wick side scrolling shooter in 15 min (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjer80/astra_63_made_a_john_wick_side_scrolling_shooter/</link>
-      <guid isPermaLink="false">t3_1yjer80</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>ChatGPT</category>
-      <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Astra 6.3 persistance mode is insane (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjgb64/astra_63_persistance_mode_is_insane/</link>
-      <guid isPermaLink="false">t3_1yjgb64</guid>
+      <title>Anyone else remember The Typing of the Dead? 🧟 (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yk641h/anyone_else_remember_the_typing_of_the_dead/</link>
+      <guid isPermaLink="false">t3_1yk641h</guid>
       <description>Open the Reddit discussion.</description>
       <category>ChatGPT</category>
       <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>OpenAI proves the abc conjecture (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjaoxj/openai_proves_the_abc_conjecture/</link>
-      <guid isPermaLink="false">t3_1yjaoxj</guid>
+      <title>A preview of the new Seedance video generation model from TikTok developer ByteDance is now generating complex full length photorealistic shorts for a… (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yk58sh/a_preview_of_the_new_seedance_video_generation/</link>
+      <guid isPermaLink="false">t3_1yk58sh</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>ChatGPT</category>
+      <reddit:rank>7</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>I wasn’t scared before. Now I’m starting to be. AI coding capabilities are becoming insane (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yk74yd/i_wasnt_scared_before_now_im_starting_to_be_ai/</link>
+      <guid isPermaLink="false">t3_1yk74yd</guid>
       <description>Open the Reddit discussion.</description>
       <category>ChatGPT</category>
       <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/w66zdfdule7i1.jpeg" />
     </item>
     <item>
-      <title>I asked ChatGPT 6.3 Astra to build a 96 KB FPS with no engine or assets (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yj7uah/i_asked_chatgpt_63_astra_to_build_a_96_kb_fps/</link>
-      <guid isPermaLink="false">t3_1yj7uah</guid>
+      <title>I sent ChatGPT to a dive bar and now it&apos;s a regular. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yk5g55/i_sent_chatgpt_to_a_dive_bar_and_now_its_a_regular/</link>
+      <guid isPermaLink="false">t3_1yk5g55</guid>
       <description>Open the Reddit discussion.</description>
       <category>ChatGPT</category>
       <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>AI execs go back and forth between talking like they are at Los Alamos building the atomic bomb and like they just released a sick new… (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjd74z/ai_execs_go_back_and_forth_between_talking_like/</link>
-      <guid isPermaLink="false">t3_1yjd74z</guid>
+      <title>My experience modelling a 3D character with Codex 6.3 Astra (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ykoxjl/my_experience_modelling_a_3d_character_with_codex/</link>
+      <guid isPermaLink="false">t3_1ykoxjl</guid>
       <description>Open the Reddit discussion.</description>
       <category>ChatGPT</category>
       <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-      <media:thumbnail url="https://i.redd.it/dw3p287cw67i1.png" />
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/inc46pjdhj7i1.png" />
     </item>
     <item>
-      <title>GPT-6.3 Astra Helped Me Build a Tool for My Own Game. Now I Can Drop In a Flower Photo and Paint a Meadow. That’s Wild. (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjsrha/gpt63_astra_helped_me_build_a_tool_for_my_own/</link>
-      <guid isPermaLink="false">t3_1yjsrha</guid>
+      <title>I made this with Astra 6.3 (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yklaey/i_made_this_with_astra_63/</link>
+      <guid isPermaLink="false">t3_1yklaey</guid>
       <description>Open the Reddit discussion.</description>
       <category>ChatGPT</category>
       <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>This is gonna end soon (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjj5h8/this_is_gonna_end_soon/</link>
-      <guid isPermaLink="false">t3_1yjj5h8</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>ChatGPT</category>
-      <reddit:rank>12</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>6.3 is new and has restored my faith in openai (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yjadkn/63_is_new_and_has_restored_my_faith_in_openai/</link>
-      <guid isPermaLink="false">t3_1yjadkn</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>ChatGPT</category>
-      <reddit:rank>13</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>It just happened! I found a use for Grokbot. (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjdqjd/it_just_happened_i_found_a_use_for_grokbot/</link>
-      <guid isPermaLink="false">t3_1yjdqjd</guid>
+      <title>GrokBot recovered over 100,000 missing Hilton points and got me Diamond status in a few hours (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykh3se/grokbot_recovered_over_100000_missing_hilton/</link>
+      <guid isPermaLink="false">t3_1ykh3se</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>My Office Grokbot Team (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yj9bl0/my_office_grokbot_team/</link>
-      <guid isPermaLink="false">t3_1yj9bl0</guid>
+      <title>On Super and was working on a single project (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yk2y32/on_super_and_was_working_on_a_single_project/</link>
+      <guid isPermaLink="false">t3_1yk2y32</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/mnxk4lzynd7i1.jpeg" />
     </item>
     <item>
-      <title>I stopped being the messenger between my AI agents (one Grok bot, Claude, and a tiny &quot;doorbell&quot;) (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjul5h/i_stopped_being_the_messenger_between_my_ai/</link>
-      <guid isPermaLink="false">t3_1yjul5h</guid>
+      <title>42 days running a one-person startup with a team of Grok Bots, first orders are in (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yklr5h/42_days_running_a_oneperson_startup_with_a_team/</link>
+      <guid isPermaLink="false">t3_1yklr5h</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-      <media:thumbnail url="https://i.redd.it/7mdfat75tb7i1.png" />
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Share your best grok bot uses (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjdefp/share_your_best_grok_bot_uses/</link>
-      <guid isPermaLink="false">t3_1yjdefp</guid>
+      <title>Thanks Auntie 😩💙😆 (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykceoa/thanks_auntie/</link>
+      <guid isPermaLink="false">t3_1ykceoa</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
-      <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>When a Grok Bot task has several steps, do you give it the whole job at once or one step at a time? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjtzmp/when_a_grok_bot_task_has_several_steps_do_you/</link>
-      <guid isPermaLink="false">t3_1yjtzmp</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>GrokBot</category>
-      <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Who are these &quot;Other Bots&quot; using my limit? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjkcnk/who_are_these_other_bots_using_my_limit/</link>
-      <guid isPermaLink="false">t3_1yjkcnk</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>GrokBot</category>
-      <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Apple music CLI make sit Grok friendly (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjkztq/apple_music_cli_make_sit_grok_friendly/</link>
-      <guid isPermaLink="false">t3_1yjkztq</guid>
+      <title>House Rules Anyone? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykagt5/house_rules_anyone/</link>
+      <guid isPermaLink="false">t3_1ykagt5</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Working Bot Animations (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yj86gz/working_bot_animations/</link>
-      <guid isPermaLink="false">t3_1yj86gz</guid>
+      <title>When you want a bot to write in your own style, do you show it an example or describe the style? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yklto9/when_you_want_a_bot_to_write_in_your_own_style_do/</link>
+      <guid isPermaLink="false">t3_1yklto9</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
     <item>
-      <title>Used my whole week’s allotment on the $30 plan to back up my bots. C’est la vie GrokBot (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yjarl3/used_my_whole_weeks_allotment_on_the_30_plan_to/</link>
-      <guid isPermaLink="false">t3_1yjarl3</guid>
-      <description>Open the Reddit discussion.</description>
-      <category>GrokBot</category>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Can Grok Bot read a table from pasted text and not mix up the columns? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yj9hwy/can_grok_bot_read_a_table_from_pasted_text_and/</link>
-      <guid isPermaLink="false">t3_1yj9hwy</guid>
+      <title>Is GrokBot worth coming back to with the lower usage limits? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykqbtx/is_grokbot_worth_coming_back_to_with_the_lower/</link>
+      <guid isPermaLink="false">t3_1ykqbtx</guid>
       <description>Open the Reddit discussion.</description>
       <category>GrokBot</category>
       <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-13T16:11:02.525Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>I&apos;ve been building a persistent AI companion with Grok Bot: here&apos;s her architecture, what would you change? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykip8p/ive_been_building_a_persistent_ai_companion_with/</link>
+      <guid isPermaLink="false">t3_1ykip8p</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>GrokBot</category>
+      <reddit:rank>12</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/kk5m8qnvsh7i1.png" />
+    </item>
+    <item>
+      <title>Point and Chat… (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ykixxw/point_and_chat/</link>
+      <guid isPermaLink="false">t3_1ykixxw</guid>
+      <description>Open the Reddit discussion.</description>
+      <category>GrokBot</category>
+      <reddit:rank>13</reddit:rank>
+      <reddit:observedAt>2026-12-14T16:56:48.953Z</reddit:observedAt>
     </item>
   </channel>
 </rss>
