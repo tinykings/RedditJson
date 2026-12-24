@@ -5,445 +5,485 @@
     <link>https://github.com/tinykings/RedditJson</link>
     <description>Up to 10 ranked posts per community, from Reddit’s Top Today pages.</description>
     <atom:link href="https://raw.githubusercontent.com/tinykings/RedditJson/refs/heads/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 16:17:28 GMT</lastBuildDate>
-    <reddit:checkedAt>2026-12-23T16:17:28.232Z</reddit:checkedAt>
-    <reddit:source name="sysadmin" status="ok" count="10" last_success_at="2026-12-23T16:17:28.232Z" />
-    <reddit:source name="apple" status="ok" count="3" last_success_at="2026-12-23T16:17:28.232Z" />
-    <reddit:source name="technology" status="ok" count="10" last_success_at="2026-12-23T16:17:28.232Z" />
-    <reddit:source name="ChatGPT" status="ok" count="10" last_success_at="2026-12-23T16:17:28.232Z" />
-    <reddit:source name="GrokBot" status="ok" count="10" last_success_at="2026-12-23T16:17:28.232Z" />
+    <lastBuildDate>Thu, 24 Dec 2026 16:50:29 GMT</lastBuildDate>
+    <reddit:checkedAt>2026-12-24T16:50:29.943Z</reddit:checkedAt>
+    <reddit:source name="sysadmin" status="ok" count="10" last_success_at="2026-12-24T16:50:29.943Z" />
+    <reddit:source name="apple" status="ok" count="7" last_success_at="2026-12-24T16:50:29.943Z" />
+    <reddit:source name="technology" status="ok" count="10" last_success_at="2026-12-24T16:50:29.943Z" />
+    <reddit:source name="ChatGPT" status="ok" count="10" last_success_at="2026-12-24T16:50:29.943Z" />
+    <reddit:source name="GrokBot" status="ok" count="10" last_success_at="2026-12-24T16:50:29.943Z" />
     <item>
-      <title>Upgrading to Windows Server 2025 (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yrg7gf/upgrading_to_windows_server_2025/</link>
-      <guid isPermaLink="false">t3_1yrg7gf</guid>
+      <title>NinjaOne Emailing my boss about our use of a service we don&apos;t even have enabled? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ys3i1f/ninjaone_emailing_my_boss_about_our_use_of_a/</link>
+      <guid isPermaLink="false">t3_1ys3i1f</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 00:49:51 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:37:36 GMT</pubDate>
       <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>SIEM (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yr6c97/siem/</link>
-      <guid isPermaLink="false">t3_1yr6c97</guid>
+      <title>John Perry Barlow, 1994: Patching will be a thing of the past (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ys52n9/john_perry_barlow_1994_patching_will_be_a_thing/</link>
+      <guid isPermaLink="false">t3_1ys52n9</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 17:40:17 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:49:20 GMT</pubDate>
       <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>How do you actually enforce screen locking when people walk away from their desks? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yruo4f/how_do_you_actually_enforce_screen_locking_when/</link>
-      <guid isPermaLink="false">t3_1yruo4f</guid>
+      <title>Tool for scanning for IIS CVE‑2026‑142748, 105519, 145705 (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yrzi6a/tool_for_scanning_for_iis_cve2026142748_105519/</link>
+      <guid isPermaLink="false">t3_1yrzi6a</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 14:28:22 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:50:38 GMT</pubDate>
       <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>How do you guys handle lost security keys? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yremn8/how_do_you_guys_handle_lost_security_keys/</link>
-      <guid isPermaLink="false">t3_1yremn8</guid>
+      <title>PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026 (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ysg79i/papercut_ngmf_security_update_scheduled_for/</link>
+      <guid isPermaLink="false">t3_1ysg79i</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 23:36:47 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 07:45:14 GMT</pubDate>
       <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>What was your path to becoming a sysadmin? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yrgpnt/what_was_your_path_to_becoming_a_sysadmin/</link>
-      <guid isPermaLink="false">t3_1yrgpnt</guid>
+      <title>What tools do you keep on hand? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ys5qp8/what_tools_do_you_keep_on_hand/</link>
+      <guid isPermaLink="false">t3_1ys5qp8</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 01:15:29 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 22:19:52 GMT</pubDate>
       <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>What&apos;s the weirdest cyberattack you saw or heard about in 2026? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yr8ohx/whats_the_weirdest_cyberattack_you_saw_or_heard/</link>
-      <guid isPermaLink="false">t3_1yr8ohx</guid>
+      <title>MS ending SMS MFA - good instructions for users for switching to Authenticator? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ys6gae/ms_ending_sms_mfa_good_instructions_for_users_for/</link>
+      <guid isPermaLink="false">t3_1ys6gae</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 19:13:17 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 22:54:05 GMT</pubDate>
       <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>CVE-2026-158251: Critical Proxmox CVE where network-only role could get root on every node (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yrv4vt/cve2026158251_critical_proxmox_cve_where/</link>
-      <guid isPermaLink="false">t3_1yrv4vt</guid>
+      <title>Spent 3 months comparing Snipe IT alternatives. This how they stack up on leavers, licences and renewals (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yryw5i/spent_3_months_comparing_snipe_it_alternatives/</link>
+      <guid isPermaLink="false">t3_1yryw5i</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 14:49:40 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:25:21 GMT</pubDate>
       <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>Need help with OneDrive retention (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yr5jol/need_help_with_onedrive_retention/</link>
-      <guid isPermaLink="false">t3_1yr5jol</guid>
+      <title>K8S Lens – Open-Source Alternatives (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ysehf9/k8s_lens_opensource_alternatives/</link>
+      <guid isPermaLink="false">t3_1ysehf9</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 17:09:04 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:01:12 GMT</pubDate>
       <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>What would you consider a fair salary for this IT role in Quebec, Canada? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yrifsd/what_would_you_consider_a_fair_salary_for_this_it/</link>
-      <guid isPermaLink="false">t3_1yrifsd</guid>
+      <title>You would think Github would be smart enough to not expire runners on Christmas Day of all days... (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yslqww/you_would_think_github_would_be_smart_enough_to/</link>
+      <guid isPermaLink="false">t3_1yslqww</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 02:44:24 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 13:29:47 GMT</pubDate>
       <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>Are there any cloning/imaging tools with bandwidth throttle feature? (r/sysadmin)</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yrpf7k/are_there_any_cloningimaging_tools_with_bandwidth/</link>
-      <guid isPermaLink="false">t3_1yrpf7k</guid>
+      <title>Windows Server/ NAS for small business? (r/sysadmin)</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ysmf6r/windows_server_nas_for_small_business/</link>
+      <guid isPermaLink="false">t3_1ysmf6r</guid>
       <category>sysadmin</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 09:38:59 GMT</pubDate>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Apple Forced to Declare App Store Violations on Its Own Website (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yr50v4/apple_forced_to_declare_app_store_violations_on/</link>
-      <guid isPermaLink="false">t3_1yr50v4</guid>
-      <category>apple</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 16:48:44 GMT</pubDate>
-      <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>HomeView is the worse Apple product I’ve ever used. (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yrfwvu/homeview_is_the_worse_apple_product_ive_ever_used/</link>
-      <guid isPermaLink="false">t3_1yrfwvu</guid>
-      <category>apple</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 00:34:59 GMT</pubDate>
-      <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Auto-capitalisation of “a questionable Apple’ (r/apple)</title>
-      <link>https://www.reddit.com/r/apple/comments/1yrmgv3/autocapitalisation_of_a_questionable_apple/</link>
-      <guid isPermaLink="false">t3_1yrmgv3</guid>
-      <category>apple</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 06:29:33 GMT</pubDate>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>New bipartisan bill would ban AI making health insurance denials (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yr7wg9/new_bipartisan_bill_would_ban_ai_making_health/</link>
-      <guid isPermaLink="false">t3_1yr7wg9</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 18:42:14 GMT</pubDate>
-      <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>X Is Down for Everyone (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yr8upd/x_is_down_for_everyone/</link>
-      <guid isPermaLink="false">t3_1yr8upd</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 19:20:30 GMT</pubDate>
-      <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>US court finds FBI violated domestic surveillance rules (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yrj8oo/us_court_finds_fbi_violated_domestic_surveillance/</link>
-      <guid isPermaLink="false">t3_1yrj8oo</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 03:27:04 GMT</pubDate>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Google admits AI search is making ‘far fewer people’ visit websites (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yreyj8/google_admits_ai_search_is_making_far_fewer/</link>
-      <guid isPermaLink="false">t3_1yreyj8</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 23:53:09 GMT</pubDate>
-      <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Sam Altman builds $30M compound with possible doomsday bunker (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yrm7qu/sam_altman_builds_30m_compound_with_possible/</link>
-      <guid isPermaLink="false">t3_1yrm7qu</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 06:14:15 GMT</pubDate>
-      <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Allstate cut hundreds of tech jobs the week before its cyber nightmare began (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yrt6r6/allstate_cut_hundreds_of_tech_jobs_the_week/</link>
-      <guid isPermaLink="false">t3_1yrt6r6</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 13:19:32 GMT</pubDate>
-      <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>The ‘Dune’ Universe Hates AI Weapons. We All Should (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yrb3ne/the_dune_universe_hates_ai_weapons_we_all_should/</link>
-      <guid isPermaLink="false">t3_1yrb3ne</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 20:56:12 GMT</pubDate>
-      <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Scientists found the missing nutrients bees need, boosting colonies up to 15-fold (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yr978q/scientists_found_the_missing_nutrients_bees_need/</link>
-      <guid isPermaLink="false">t3_1yr978q</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 19:34:38 GMT</pubDate>
-      <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yridrd/we_found_the_crypto_wallets_used_to_funnel/</link>
-      <guid isPermaLink="false">t3_1yridrd</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 02:41:23 GMT</pubDate>
-      <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>US agencies find Nvidia chips inside Iranian drones used to target US forces (r/technology)</title>
-      <link>https://www.reddit.com/r/technology/comments/1yrq0pd/us_agencies_find_nvidia_chips_inside_iranian/</link>
-      <guid isPermaLink="false">t3_1yrq0pd</guid>
-      <category>technology</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 10:16:50 GMT</pubDate>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Axios reporter on what AI researchers say behind closed doors while their CEOs talk about safety: &quot;Over two dozen sources of mine in and around the frontier AI labs… (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrl1ut/axios_reporter_on_what_ai_researchers_say_behind/</link>
-      <guid isPermaLink="false">t3_1yrl1ut</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 05:07:04 GMT</pubDate>
-      <reddit:rank>1</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>OpenAI Pulls the Rug From Under ChatGPT Plus (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrmo10/openai_pulls_the_rug_from_under_chatgpt_plus/</link>
-      <guid isPermaLink="false">t3_1yrmo10</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 06:42:04 GMT</pubDate>
-      <reddit:rank>2</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Made a short film about growing up in India using GPT-6.3 Astra in Blender. No video model. (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrkdb6/made_a_short_film_about_growing_up_in_india_using/</link>
-      <guid isPermaLink="false">t3_1yrkdb6</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 04:28:57 GMT</pubDate>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>I asked ChatGPT to audit 18 years of Amazon purchases. It produced a 19-tab Excel workbook and emotional damage. (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrf5xe/i_asked_chatgpt_to_audit_18_years_of_amazon/</link>
-      <guid isPermaLink="false">t3_1yrf5xe</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:58 GMT</pubDate>
-      <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Ed Zitron has said &quot;AI is hitting a wall&quot; every month since 2024. He has been wrong every time. (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yru7u6/ed_zitron_has_said_ai_is_hitting_a_wall_every/</link>
-      <guid isPermaLink="false">t3_1yru7u6</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 14:07:50 GMT</pubDate>
-      <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Tomorrow, ChatGPT Plus becomes a one-model subscription (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrfx2m/tomorrow_chatgpt_plus_becomes_a_onemodel/</link>
-      <guid isPermaLink="false">t3_1yrfx2m</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 00:35:14 GMT</pubDate>
-      <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Anthropic is getting out of hand (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrh4m1/anthropic_is_getting_out_of_hand/</link>
-      <guid isPermaLink="false">t3_1yrh4m1</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 01:37:01 GMT</pubDate>
-      <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-      <media:thumbnail url="https://i.redd.it/pmdzhklrq79i1.jpeg" />
-    </item>
-    <item>
-      <title>Is this Usage thing going to be fixed? (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrb7oc/is_this_usage_thing_going_to_be_fixed/</link>
-      <guid isPermaLink="false">t3_1yrb7oc</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 21:01:10 GMT</pubDate>
-      <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Joining the cancellation bandwagon (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yr4pel/joining_the_cancellation_bandwagon/</link>
-      <guid isPermaLink="false">t3_1yr4pel</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 16:36:06 GMT</pubDate>
-      <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>I asked ChatGPT whether the goose in this Italian police photograph was actually a police officer. Things escalated. (r/ChatGPT)</title>
-      <link>https://www.reddit.com/r/ChatGPT/comments/1yrj7ok/i_asked_chatgpt_whether_the_goose_in_this_italian/</link>
-      <guid isPermaLink="false">t3_1yrj7ok</guid>
-      <category>ChatGPT</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 03:25:36 GMT</pubDate>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-      <media:thumbnail url="https://i.redd.it/xzlrihes889i1.jpeg" />
-    </item>
-    <item>
-      <title>How is GrokBot so good when Grok is so bad (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrg6sw/how_is_grokbot_so_good_when_grok_is_so_bad/</link>
-      <guid isPermaLink="false">t3_1yrg6sw</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 00:48:56 GMT</pubDate>
-      <reddit:rank>3</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Mildly infuriating: they changed the bot eye color (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrim5r/mildly_infuriating_they_changed_the_bot_eye_color/</link>
-      <guid isPermaLink="false">t3_1yrim5r</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 02:53:52 GMT</pubDate>
-      <reddit:rank>4</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>GrokBot con el doble de uso hasta el 4 de enero. (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrq3h5/grokbot_con_el_doble_de_uso_hasta_el_4_de_enero/</link>
-      <guid isPermaLink="false">t3_1yrq3h5</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 10:21:33 GMT</pubDate>
-      <reddit:rank>5</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Grok bot made us over a grand! (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrw0wy/grok_bot_made_us_over_a_grand/</link>
-      <guid isPermaLink="false">t3_1yrw0wy</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 15:27:47 GMT</pubDate>
-      <reddit:rank>6</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Using Claude Code with Grokbot? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yr9zy8/using_claude_code_with_grokbot/</link>
-      <guid isPermaLink="false">t3_1yr9zy8</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 20:08:06 GMT</pubDate>
-      <reddit:rank>7</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>How to maintain continuity when switching between AIs on long-term projects? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrr286/how_to_maintain_continuity_when_switching_between/</link>
-      <guid isPermaLink="false">t3_1yrr286</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 11:22:09 GMT</pubDate>
-      <reddit:rank>8</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>Live grokbot but right now I feel a bit jibbed … (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrlcvx/live_grokbot_but_right_now_i_feel_a_bit_jibbed/</link>
-      <guid isPermaLink="false">t3_1yrlcvx</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 05:24:01 GMT</pubDate>
-      <reddit:rank>9</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>iCloud connectors (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yr89tn/icloud_connectors/</link>
-      <guid isPermaLink="false">t3_1yr89tn</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 18:57:08 GMT</pubDate>
-      <reddit:rank>10</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-    </item>
-    <item>
-      <title>How comfortable should I be turning on “Always Allow” when it comes to opening files and running tasks in MacOS GrokBot settings? (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yri3pm/how_comfortable_should_i_be_turning_on_always/</link>
-      <guid isPermaLink="false">t3_1yri3pm</guid>
-      <category>GrokBot</category>
-      <description>Open the Reddit discussion.</description>
-      <pubDate>Wed, 23 Dec 2026 02:26:36 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:04:31 GMT</pubDate>
       <reddit:rank>11</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
-      <media:thumbnail url="https://i.redd.it/evqztg4pz79i1.png" />
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
     <item>
-      <title>Setup Question (r/GrokBot)</title>
-      <link>https://www.reddit.com/r/GrokBot/comments/1yrewu6/setup_question/</link>
-      <guid isPermaLink="false">t3_1yrewu6</guid>
+      <title>Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ys5gia/apple_warns_screen_protectors_could_damage_iphone/</link>
+      <guid isPermaLink="false">t3_1ys5gia</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:06:43 GMT</pubDate>
+      <reddit:rank>1</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ysckuv/iphone_duo_2_rumored_to_get_iphone_18_prostyle/</link>
+      <guid isPermaLink="false">t3_1ysckuv</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 04:12:57 GMT</pubDate>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Apple&apos;s First Touchscreen MacBook Pro Reportedly Off to a Slow Start (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ysmzxc/apples_first_touchscreen_macbook_pro_reportedly/</link>
+      <guid isPermaLink="false">t3_1ysmzxc</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 14:32:27 GMT</pubDate>
+      <reddit:rank>3</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Apple says Epic’s document review fails to prove it withheld key records (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ys5vr8/apple_says_epics_document_review_fails_to_prove/</link>
+      <guid isPermaLink="false">t3_1ys5vr8</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:26:43 GMT</pubDate>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ysl7m1/oled_displays_for_11inch_ipad_air_reportedly/</link>
+      <guid isPermaLink="false">t3_1ysl7m1</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 13:00:28 GMT</pubDate>
+      <reddit:rank>5</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ysotvv/an_arm_hackintosh_with_a_metal_driver_for_amd/</link>
+      <guid isPermaLink="false">t3_1ysotvv</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 15:58:03 GMT</pubDate>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>AirPods With Cameras Could Be Apple&apos;s &apos;Flagship AI Device&apos; (r/apple)</title>
+      <link>https://www.reddit.com/r/apple/comments/1ys5uli/airpods_with_cameras_could_be_apples_flagship_ai/</link>
+      <guid isPermaLink="false">t3_1ys5uli</guid>
+      <category>apple</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:25:09 GMT</pubDate>
+      <reddit:rank>7</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysa4v4/spacex_employee_died_after_being_pressured_to/</link>
+      <guid isPermaLink="false">t3_1ysa4v4</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 01:58:30 GMT</pubDate>
+      <reddit:rank>1</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ys4d44/spacex_acknowledges_it_limited_starlink_drone/</link>
+      <guid isPermaLink="false">t3_1ys4d44</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 21:16:03 GMT</pubDate>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Judge bans sale of Meta camera glasses in the Netherlands (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysjd6z/judge_bans_sale_of_meta_camera_glasses_in_the/</link>
+      <guid isPermaLink="false">t3_1ysjd6z</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 11:10:13 GMT</pubDate>
+      <reddit:rank>3</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Claude is refusing to do a ton of math now (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ys1bdw/claude_is_refusing_to_do_a_ton_of_math_now/</link>
+      <guid isPermaLink="false">t3_1ys1bdw</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 19:04:29 GMT</pubDate>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>CD and DVD sales soar as buyers get ‘fed up’ with streaming / More people appear to be going back to physical media (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysmssl/cd_and_dvd_sales_soar_as_buyers_get_fed_up_with/</link>
+      <guid isPermaLink="false">t3_1ysmssl</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 14:22:50 GMT</pubDate>
+      <reddit:rank>5</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ys3q31/holiday_shoppers_revolt_over_ai_slop_infiltrating/</link>
+      <guid isPermaLink="false">t3_1ys3q31</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 20:47:35 GMT</pubDate>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>&apos;Don&apos;t lie&apos;: Major study finds the pushback against AI-generated slop content has truly begun — with Gen Z leading the fight (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ys6fco/dont_lie_major_study_finds_the_pushback_against/</link>
+      <guid isPermaLink="false">t3_1ys6fco</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:52:45 GMT</pubDate>
+      <reddit:rank>7</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>AI is to videogames what Ozempic is to Hollywood celebs, says Gears of War creator Cliff Bleszinski: &quot;Everyone&apos;s doing it, no one is admitting it. Worst kept secret.&quot; (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysccik/ai_is_to_videogames_what_ozempic_is_to_hollywood/</link>
+      <guid isPermaLink="false">t3_1ysccik</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 04:00:13 GMT</pubDate>
+      <reddit:rank>8</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysaikg/crusader_kings_3_fans_in_open_revolt_as_studio/</link>
+      <guid isPermaLink="false">t3_1ysaikg</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 02:18:40 GMT</pubDate>
+      <reddit:rank>9</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Utility sues 14 landowners in Lincoln Parish to force high-voltage power line for Meta&apos;s $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power… (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ysl3he/utility_sues_14_landowners_in_lincoln_parish_to/</link>
+      <guid isPermaLink="false">t3_1ysl3he</guid>
+      <category>technology</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 12:54:06 GMT</pubDate>
+      <reddit:rank>10</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Astra with AR glasses (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ys1ka6/astra_with_ar_glasses/</link>
+      <guid isPermaLink="false">t3_1ys1ka6</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 19:14:55 GMT</pubDate>
+      <reddit:rank>1</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>AI has taken over animation (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ysb6qu/ai_has_taken_over_animation/</link>
+      <guid isPermaLink="false">t3_1ysb6qu</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 02:56:39 GMT</pubDate>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>I asked ChatGPT if Santa is real (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ys2r6b/i_asked_chatgpt_if_santa_is_real/</link>
+      <guid isPermaLink="false">t3_1ys2r6b</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 20:05:01 GMT</pubDate>
+      <reddit:rank>3</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Remember those AI agents that got married? OpenAI just released their wedding photos. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ysg5hx/remember_those_ai_agents_that_got_married_openai/</link>
+      <guid isPermaLink="false">t3_1ysg5hx</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 07:42:11 GMT</pubDate>
+      <reddit:rank>4</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/j4h64jbvog9i1.jpeg" />
+    </item>
+    <item>
+      <title>ChatGPT just gave me a gift of spending the entire Christmas break with its competitors. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yrz2q8/chatgpt_just_gave_me_a_gift_of_spending_the/</link>
+      <guid isPermaLink="false">t3_1yrz2q8</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 17:32:51 GMT</pubDate>
+      <reddit:rank>5</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>OpenAI is listening. Just not to us. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ys8w4u/openai_is_listening_just_not_to_us/</link>
+      <guid isPermaLink="false">t3_1ys8w4u</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 00:51:38 GMT</pubDate>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>The 5.6 model was retired today. Time to say goodbye. (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ys6v9x/the_56_model_was_retired_today_time_to_say_goodbye/</link>
+      <guid isPermaLink="false">t3_1ys6v9x</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 23:14:00 GMT</pubDate>
+      <reddit:rank>7</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/sutoxbc36e9i1.jpeg" />
+    </item>
+    <item>
+      <title>Is anyone else genuinely exhausted by how unreliable ChatGPT has become lately? (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yseqyu/is_anyone_else_genuinely_exhausted_by_how/</link>
+      <guid isPermaLink="false">t3_1yseqyu</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 06:16:21 GMT</pubDate>
+      <reddit:rank>8</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Honesty (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1yrygve/honesty/</link>
+      <guid isPermaLink="false">t3_1yrygve</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 17:07:44 GMT</pubDate>
+      <reddit:rank>9</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Sol (r/ChatGPT)</title>
+      <link>https://www.reddit.com/r/ChatGPT/comments/1ys08u3/sol/</link>
+      <guid isPermaLink="false">t3_1ys08u3</guid>
+      <category>ChatGPT</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 18:20:08 GMT</pubDate>
+      <reddit:rank>10</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>I&apos;ve used Grok Bot as my &quot;chief of staff&quot; since November: what works, what doesn&apos;t, and the security bit that worries me (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yryvb0/ive_used_grok_bot_as_my_chief_of_staff_since/</link>
+      <guid isPermaLink="false">t3_1yryvb0</guid>
       <category>GrokBot</category>
       <description>Open the Reddit discussion.</description>
-      <pubDate>Tue, 22 Dec 2026 23:50:48 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:24:19 GMT</pubDate>
+      <reddit:rank>1</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Free usage reset for Christmas (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ys44zh/free_usage_reset_for_christmas/</link>
+      <guid isPermaLink="false">t3_1ys44zh</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 21:05:49 GMT</pubDate>
+      <reddit:rank>2</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>2x usage for the holiday. (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yrzeyu/2x_usage_for_the_holiday/</link>
+      <guid isPermaLink="false">t3_1yrzeyu</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 17:47:01 GMT</pubDate>
+      <reddit:rank>3</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+      <media:thumbnail url="https://i.redd.it/cw6xq0swjc9i1.jpeg" />
+    </item>
+    <item>
+      <title>Interesting barriers (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ys6gqp/interesting_barriers/</link>
+      <guid isPermaLink="false">t3_1ys6gqp</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:54:45 GMT</pubDate>
+      <reddit:rank>5</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Grokbot torrent search worked fine, until I used it via my Tesla (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ys5mjy/grokbot_torrent_search_worked_fine_until_i_used/</link>
+      <guid isPermaLink="false">t3_1ys5mjy</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 22:14:27 GMT</pubDate>
+      <reddit:rank>6</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Third-party restrictions are taking away some of the fun of using Grok Bot (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ysjcpl/thirdparty_restrictions_are_taking_away_some_of/</link>
+      <guid isPermaLink="false">t3_1ysjcpl</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 11:09:24 GMT</pubDate>
+      <reddit:rank>7</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Grokbot says it can&apos;t make apps anymore on legacy Supergrok plan (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ys52d3/grokbot_says_it_cant_make_apps_anymore_on_legacy/</link>
+      <guid isPermaLink="false">t3_1ys52d3</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 21:48:56 GMT</pubDate>
+      <reddit:rank>9</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Has anyone let Grok run their eBay? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ys32fl/has_anyone_let_grok_run_their_ebay/</link>
+      <guid isPermaLink="false">t3_1ys32fl</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Wed, 23 Dec 2026 20:18:29 GMT</pubDate>
+      <reddit:rank>10</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Just signed up for GrokBot Ultra, but is it really that different besides more token credits every month? (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1ysnwoa/just_signed_up_for_grokbot_ultra_but_is_it_really/</link>
+      <guid isPermaLink="false">t3_1ysnwoa</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 15:15:17 GMT</pubDate>
+      <reddit:rank>11</reddit:rank>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
+    </item>
+    <item>
+      <title>Well it finally happened to me (r/GrokBot)</title>
+      <link>https://www.reddit.com/r/GrokBot/comments/1yseih3/well_it_finally_happened_to_me/</link>
+      <guid isPermaLink="false">t3_1yseih3</guid>
+      <category>GrokBot</category>
+      <description>Open the Reddit discussion.</description>
+      <pubDate>Thu, 24 Dec 2026 06:02:51 GMT</pubDate>
       <reddit:rank>12</reddit:rank>
-      <reddit:observedAt>2026-12-23T16:17:28.232Z</reddit:observedAt>
+      <reddit:observedAt>2026-12-24T16:50:29.943Z</reddit:observedAt>
     </item>
   </channel>
 </rss>
